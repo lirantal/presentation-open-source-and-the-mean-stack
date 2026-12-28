@@ -46,7 +46,7 @@
     "grunt-zip": "~1.0.0",
     "grunt": "~1.6.2",
     "node-sass": "~9.0.0",
-    "@changesets/changelog-github": "^1.0.0",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.0",
     "markdownlint-cli": "0.50.1"
   },
